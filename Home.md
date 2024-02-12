@@ -25,8 +25,10 @@ Welkom in de wiki voor leertaak: _"connect-your-tribe-squad-page"._
 
 Deze opdracht is done als:
 
-- Je hebt je visitekaartje gemaakt met Node
-- Je kaartje gebruikt gegevens uit de REST API op whois.fdnd.nl
-- Je kaartje is gepubliceerd via cyclic.sh
-- Het eindresultaat en iteratieve werkwijze is gedocumenteerd in de Wiki
+ - Je hebt een website voor je squad ontworpen en gemaakt met Node en de WHOIS API
+ - Je website is online gepubliceerd
+ - Je hebt gewerkt volgens de verschillende fases van de development-lifecycle en je iteratieve werkwijze is gedocumenteerd in de Wiki
+ - Je hebt comments in je Node-code waarmee de code is uitgelegd
+ - Je hebt comments in de EJS bestanden waarmee een loop en/of andere code is uitgelegd
+ - Je hebt in de Readme bij 'Kenmerken' uitgelegd wat Node is, wat Express is en wat EJS doet
 
