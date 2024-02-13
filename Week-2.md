@@ -6,6 +6,9 @@ Om wat ideeën te krijgen voor onze Squadpage heeft ieder teamlid 6 schetsen gem
  
 <img width="600" src="https://github.com/TygoWolven/connect-your-tribe-squad-page/assets/144010858/b858d867-73a6-4129-97d7-031f1f664dc3">
 
+Uit deze 6 ideeën heb ik besloten geen keuze te maken, omdat mij inneens een veel beter idee te binnen schoot. Dit noem ik mijn bonus idee, de hele pagina is donker en je maakt gebruik van een zaklamp als cursor om te schijnen op de content die je wilt bekijken. Dit idee leek mij wel grappig omdat dit iets geheimzinnigs heeft, waardoor je wilt gaan onderzoeken. Dat sluit mooi aan op een Squadpage, omdat je op een Squadpage wilt onderzoeken wie er allemaal in de Squad zitten.
+
+<img width="600" src="https://github.com/TygoWolven/connect-your-tribe-squad-page/assets/144010858/41e5b826-c00c-4816-b6c0-49687b7c2430">
 
 ## Bouwen
 
