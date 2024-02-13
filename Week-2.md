@@ -9,7 +9,7 @@ Om wat ideeën te krijgen voor onze Squadpage heeft ieder teamlid 6 schetsen gem
 
 ## Bouwen
 
-Nu ik mijn idee heb gekozen begin ik met het maken van de header, waar ik de filters in ga verwerken.
+Nu ik mijn idee heb gekozen begin ik met het maken van de header, waar ik de filters in ga verwerken. Het idee is om een enkele knop te maken om te filteren, en zodra je op de knop klikt er een compleet filtermenu in je scherm komt.
 
 ## Testen
 
