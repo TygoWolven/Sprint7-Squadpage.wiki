@@ -2,7 +2,7 @@
 
 ## Ontwerpen
 
-Om wat ideeën te krijgen voor onze Squadpage heeft ieder teamlid 6 schetsen gemaakt. Mijn schetsen heb ik gemaakt in Figma, en zijn hier onder te zien.
+Om wat ideeën te krijgen voor onze Squadpage heeft ieder teamlid 6 schetsen gemaakt. Mijn schetsen heb ik gemaakt in Figma, en zijn hier onder te zien. In mijn geval zijn het meer ideeën dan daadwerkelijk schetsen, omdat met deze stap nog niet duidelijk hoeft te zijn hoe de gehele pagina er uit hoeft te zien.
  
 <img width="600" src="https://github.com/TygoWolven/connect-your-tribe-squad-page/assets/144010858/b858d867-73a6-4129-97d7-031f1f664dc3">
 
