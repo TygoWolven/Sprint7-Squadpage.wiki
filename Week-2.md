@@ -9,6 +9,8 @@ Om wat ideeën te krijgen voor onze Squadpage heeft ieder teamlid 6 schetsen gem
 
 ## Bouwen
 
+Nu ik mijn idee heb gekozen begin ik met het maken van de header, waar ik de filters in ga verwerken.
+
 ## Testen
 
 ## Integreren
