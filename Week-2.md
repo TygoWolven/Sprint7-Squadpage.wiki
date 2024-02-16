@@ -14,7 +14,9 @@ Uit deze 6 ideeën heb ik besloten geen keuze te maken, omdat mij inneens een ve
 
 Nu ik mijn idee heb gekozen begin ik met het maken van de header, waar ik de filters in ga verwerken. Het idee is om een enkele knop te maken om te filteren, en zodra je op de knop klikt er een compleet filtermenu in je scherm komt.
 
-<img width="600" src="https://github.com/TygoWolven/connect-your-tribe-squad-page/assets/144010858/4d3bddb9-0e9b-404f-a1d0-40ac8f60f74b">
+<img width="500" src="https://github.com/TygoWolven/connect-your-tribe-squad-page/assets/144010858/4d3bddb9-0e9b-404f-a1d0-40ac8f60f74b">
+
+<img width=""500" src="https://github.com/TygoWolven/connect-your-tribe-squad-page/assets/144010858/62e1c638-7d27-421c-acd9-9b7ba86707c0">
 
 ## Testen
 
