@@ -48,6 +48,8 @@ Hierboven is het resultaat te zien van wat ik heb gemaakt. Ik zal hier van ook n
 
 ## Integreren
 
+Om deze pagina zichtbaar te krijgen moet ik via de Terminal van Visual Studio Code een 'npm start' uitvoeren. Zo open ik lokaal een pagina waarop mijn werk te zien is. Om deze website voor iedereen zichtbaar te krijgen maak ik gebruik van Cyclic. Hierop maak ik gratis een server aan waar mijn website op kan runnen.
+
 ## Code Review
 
 Bij deze Code Review kreeg maar 1 teamlid feedback op zijn code. In dit geval was dat Seijno, omdat zijn gemaakte werk beter te bespreken was dan dat van mij. Omdat ik al een completere pagina had gemaakt vergeleken met de rest.
