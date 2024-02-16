@@ -18,6 +18,32 @@ Nu ik mijn idee heb gekozen begin ik met het maken van de header, waar ik de fil
 
 <img width="500" src="https://github.com/TygoWolven/connect-your-tribe-squad-page/assets/144010858/62e1c638-7d27-421c-acd9-9b7ba86707c0">
 
+Hierboven is het resultaat te zien van wat ik heb gemaakt. Ik zal hier van ook nog even de code laten zien, zodat het duidelijk is hoe ik dit heb gemaakt.
+
+```HTML
+#menu-button {
+    position: fixed;
+    top: 20px;
+    left: 0;
+    right: 0;
+
+    margin: 0 auto;
+    padding: 8px 16px;
+    width: fit-content;
+    z-index: 100;
+
+    color: white;
+    font-weight: 900;
+    text-transform: uppercase;
+
+    backdrop-filter: blur(12px);
+    background: rgba(5, 5, 5, 0.4);
+    border: var(--border) rgba(250, 250, 250, 0.2);
+    box-shadow: 0 8px 32px 0 rgba(5, 5, 5, 0.3);
+    border-radius: var(--round);
+}
+```
+
 ## Testen
 
 ## Integreren
