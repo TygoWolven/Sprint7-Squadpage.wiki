@@ -20,6 +20,8 @@ Nu ik mijn idee heb gekozen begin ik met het maken van de header, waar ik de fil
 
 ## Code Review
 
+
+
 ### Feedback Seijno <br>
 De squadnamen wilden niet inrenderen op de pagina. Dit kwam vanwege een verkeerde root in het 'server.js' bestand. Deze heeft Seijno moeten gaan koppelen aan de hand van de 'squad.data', in plaats van de 'person.data'. 
 
