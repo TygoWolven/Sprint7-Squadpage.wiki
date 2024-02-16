@@ -25,4 +25,4 @@ De squadnamen wilden niet inrenderen op de pagina. Dit kwam vanwege een verkeerd
 
 Zodra hij een squad wilt openen om alle leerlingen binnen deze squad te bekijken, verdwijnt alle styling van de pagina. Deze wilt hij graag includen over elke pagina, maar zodra hij dat probeert, breekt de pagina en werkt niks meer. Hier was op het moment geen oplossing voor gevonden, Justus zou later even komen kijken bij Seijno.
 
-
+Copyright © Tygo Wolven 2024. All Rights Reserved 
