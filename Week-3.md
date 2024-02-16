@@ -10,3 +10,6 @@
 
 ## Code Review
 
+<br>
+
+*Copyright © 2024. Tygo Wolven. All Rights Reserved.*
