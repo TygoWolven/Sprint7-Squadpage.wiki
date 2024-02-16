@@ -20,3 +20,8 @@ Nu ik mijn idee heb gekozen begin ik met het maken van de header, waar ik de fil
 
 ## Code Review
 
+### Feedback Seijno
+
+De Squadnamen renderde niet, vanwege een verkeerde root in de 'server.js'. Deze moet hij gaan koppelen aan de hand van de 'squad.data', ipv de 'person.data'. Zodra hij een Squad wil openen, verdwijnt alle styling van de pagina. Deze wilt hij graag includen over elke pagina, maar zodra hij dat maakt breekt de pagina.
+
+
