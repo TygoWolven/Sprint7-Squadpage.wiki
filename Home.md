@@ -32,4 +32,6 @@ Deze opdracht is done als:
  - Je hebt comments in de EJS bestanden waarmee een loop en/of andere code is uitgelegd
  - Je hebt in de Readme bij 'Kenmerken' uitgelegd wat Node is, wat Express is en wat EJS doet
 
+<br>
+
 *Copyright © 2024. Tygo Wolven. All Rights Reserved.*
