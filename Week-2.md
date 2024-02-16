@@ -18,7 +18,7 @@ Nu ik mijn idee heb gekozen begin ik met het maken van de header, waar ik de fil
 
 <img width="500" src="https://github.com/TygoWolven/connect-your-tribe-squad-page/assets/144010858/62e1c638-7d27-421c-acd9-9b7ba86707c0">
 
-Hierboven is het resultaat te zien van wat ik heb gemaakt. Ik zal hier van ook nog even de code laten zien, zodat het duidelijk is hoe ik dit heb gemaakt.
+Hierboven is het resultaat te zien van wat ik heb gemaakt. Ik zal hier van ook nog even de code laten zien, zodat het duidelijk is hoe ik dit heb gemaakt. Als eerste heb ik hier de CSS voor de button waarmee je de filters kunt openen. Deze heb ik gepositioneerd aan de hand van 'fixed' zodat deze altijd boven in het scherm blijft staan. Verder heb ik een aantal properties meegegeven om de knop mooi te maken. Denk hierbij aan een blur als achtergrond, met daarbij een border en een box-shadow.
 
 ```HTML
 #menu-button {
