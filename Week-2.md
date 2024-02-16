@@ -20,8 +20,9 @@ Nu ik mijn idee heb gekozen begin ik met het maken van de header, waar ik de fil
 
 ## Code Review
 
-### Feedback Seijno
+### Feedback Seijno <br>
+De squadnamen wilden niet inrenderen op de pagina. Dit kwam vanwege een verkeerde root in het 'server.js' bestand. Deze heeft Seijno moeten gaan koppelen aan de hand van de 'squad.data', in plaats van de 'person.data'. 
 
-De Squadnamen renderde niet, vanwege een verkeerde root in de 'server.js'. Deze moet hij gaan koppelen aan de hand van de 'squad.data', ipv de 'person.data'. Zodra hij een Squad wil openen, verdwijnt alle styling van de pagina. Deze wilt hij graag includen over elke pagina, maar zodra hij dat maakt breekt de pagina.
+Zodra hij een squad wilt openen om alle leerlingen binnen deze squad te bekijken, verdwijnt alle styling van de pagina. Deze wilt hij graag includen over elke pagina, maar zodra hij dat probeert, breekt de pagina en werkt niks meer. Hier was op het moment geen oplossing voor gevonden, Justus zou later even komen kijken bij Seijno.
 
 
