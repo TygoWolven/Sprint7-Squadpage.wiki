@@ -26,6 +26,17 @@ Hierboven is het resultaat te zien van wat ik heb gemaakt. Ik zal hier van ook n
 
 ![image](https://github.com/TygoWolven/connect-your-tribe-squad-page/assets/144010858/ce187d74-0b90-42f0-8cbb-7af826769964)
 
+```HTML
+<div class="start-page">
+  <h2 id="start-page-title">Laten we naar<br>de ruimte gaan!</h2>
+  <div class="switch">
+    <div class="button">
+      <div class="button-before">
+      </div>
+    </div>
+  </div>
+</div>
+```
 
 ```HTML
 #menu-button {
