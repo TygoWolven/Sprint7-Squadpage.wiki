@@ -26,6 +26,8 @@ Hierboven is het resultaat te zien van wat ik heb gemaakt. Ik zal hier van ook n
 
 ![image](https://github.com/TygoWolven/connect-your-tribe-squad-page/assets/144010858/ce187d74-0b90-42f0-8cbb-7af826769964)
 
+![image](https://github.com/TygoWolven/connect-your-tribe-squad-page/assets/144010858/b4468a81-4d61-4a2c-b269-fa97deaec78d)
+
 ```HTML
 <div class="start-page">
   <h2 id="start-page-title">Hey! Ik zie niks!<br>Doe het licht aan!</h2>
