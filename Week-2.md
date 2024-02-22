@@ -28,7 +28,7 @@ Hierboven is het resultaat te zien van wat ik heb gemaakt. Ik zal hier van ook n
 
 ```HTML
 <div class="start-page">
-  <h2 id="start-page-title">Laten we naar<br>de ruimte gaan!</h2>
+  <h2 id="start-page-title">Hey! Ik zie niks!<br>Doe het licht aan!</h2>
   <div class="switch">
     <div class="button">
       <div class="button-before">
