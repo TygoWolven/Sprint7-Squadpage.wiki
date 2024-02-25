@@ -1,5 +1,7 @@
 ## Analyseren
 
+Om dit project te starten, hebben we met de groep een snelle analyse gedaan van wat er moet gebeuren. We hebben allemaal de instructies doorgelezen en op basis daarvan een planning gemaakt voor deze week. Ik zit in de groep met Seijno en met Rukiya.
+
 ## Ontwerpen
 
 Om wat ideeën te krijgen voor onze Squadpage heeft ieder teamlid 6 schetsen gemaakt. Mijn schetsen heb ik gemaakt in Figma, en zijn hier onder te zien. In mijn geval zijn het meer ideeën dan daadwerkelijk schetsen, omdat met deze stap nog niet duidelijk hoeft te zijn hoe de gehele pagina er uit hoeft te zien.
