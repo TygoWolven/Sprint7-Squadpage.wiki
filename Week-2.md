@@ -14,9 +14,8 @@ Uit deze 6 ideeën heb ik besloten geen keuze te maken, omdat mij inneens een ve
 
 Nu ik mijn idee heb gekozen begin ik met het maken van de header, waar ik de filters in ga verwerken. Het idee is om een enkele knop te maken om te filteren, en zodra je op de knop klikt er een compleet filtermenu in je scherm komt.
 
-<img width="400" src="https://github.com/TygoWolven/connect-your-tribe-squad-page/assets/144010858/12952732-ee48-41f3-90e8-5f589d70f53a">
-
-<img width="400" src="https://github.com/TygoWolven/connect-your-tribe-squad-page/assets/144010858/62e1c638-7d27-421c-acd9-9b7ba86707c0">
+<img width="300" src="https://github.com/TygoWolven/connect-your-tribe-squad-page/assets/144010858/12952732-ee48-41f3-90e8-5f589d70f53a"> <br>
+<img width="300" src="https://github.com/TygoWolven/connect-your-tribe-squad-page/assets/144010858/62e1c638-7d27-421c-acd9-9b7ba86707c0">
 
 Hierboven is het resultaat te zien van wat ik heb gemaakt. Ik zal hier van ook nog even de code laten zien, zodat het duidelijk is hoe ik dit heb gemaakt. Als eerste heb ik hier de CSS voor de button waarmee je de filters kunt openen. Deze heb ik gepositioneerd aan de hand van 'fixed' zodat deze altijd boven in het scherm blijft staan. Verder heb ik een aantal properties meegegeven om de knop mooi te maken. Denk hierbij aan een blur als achtergrond, met daarbij een border en een box-shadow.
 
@@ -48,7 +47,7 @@ Hierboven is het resultaat te zien van wat ik heb gemaakt. Ik zal hier van ook n
 
 <img width="600" src="https://github.com/TygoWolven/connect-your-tribe-squad-page/assets/144010858/4f72bde7-be13-467c-8b8f-4fa9a863d7e8">
 
-<img width="600" src="https://github.com/TygoWolven/connect-your-tribe-squad-page/assets/144010858/ce187d74-0b90-42f0-8cbb-7af826769964">
+<img width="300" src="https://github.com/TygoWolven/connect-your-tribe-squad-page/assets/144010858/ce187d74-0b90-42f0-8cbb-7af826769964">
 
 ```HTML
 <div class="start-page">
