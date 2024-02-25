@@ -72,6 +72,8 @@ Nu is deze versie van de pagina klaar. En als kers op de taart nog even een icoo
 
 ## Testen
 
+De grootste tester van deze pagina ben ik zelf, tijdens het maken van deze versie ben ik na elke paar regels nieuwe code gaan testen of dit werkte, en of dit het gewenste resultaat had. Was dit niet zo? Dan ging ik nieuwe code schrijven en opnieuw testen... testen.. en nog eens testen.
+
 ## Integreren
 
 Om deze pagina zichtbaar te krijgen moet ik via de Terminal van Visual Studio Code een 'npm start' uitvoeren. Zo open ik lokaal een pagina waarop mijn werk te zien is. Om deze website voor iedereen zichtbaar te krijgen maak ik gebruik van Cyclic. Hierop maak ik gratis een server aan waar mijn website op kan runnen.
