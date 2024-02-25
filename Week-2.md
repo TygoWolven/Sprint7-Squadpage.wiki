@@ -1,6 +1,6 @@
 ## Analyseren
 
-Om dit project te starten, hebben we met de groep een snelle analyse gedaan van wat er moet gebeuren. We hebben allemaal de instructies doorgelezen en op basis daarvan een planning gemaakt voor deze week. Ik zit in de groep met Seijno en met Rukiya.
+Om dit project te starten, hebben we met de groep (Rukiya, Seijno en ik) een snelle analyse gedaan van wat er moet gebeuren. We hebben allemaal de instructies doorgelezen en op basis daarvan een planning gemaakt voor deze week. De planning gaat als volgt:
 
 ## Ontwerpen
 
