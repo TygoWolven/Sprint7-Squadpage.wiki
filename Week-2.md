@@ -20,26 +20,6 @@ Nu ik mijn idee heb gekozen begin ik met het maken van de header, waar ik de fil
 
 Hierboven is het resultaat te zien van wat ik heb gemaakt. Ik zal hier van ook nog even de code laten zien, zodat het duidelijk is hoe ik dit heb gemaakt. Als eerste heb ik hier de CSS voor de button waarmee je de filters kunt openen. Deze heb ik gepositioneerd aan de hand van 'fixed' zodat deze altijd boven in het scherm blijft staan. Verder heb ik een aantal properties meegegeven om de knop mooi te maken. Denk hierbij aan een blur als achtergrond, met daarbij een border en een box-shadow.
 
-![image](https://github.com/TygoWolven/connect-your-tribe-squad-page/assets/144010858/ac280f68-a3a1-44c1-9551-b3f9e5c37db5)
-
-![image](https://github.com/TygoWolven/connect-your-tribe-squad-page/assets/144010858/4f72bde7-be13-467c-8b8f-4fa9a863d7e8)
-
-![image](https://github.com/TygoWolven/connect-your-tribe-squad-page/assets/144010858/ce187d74-0b90-42f0-8cbb-7af826769964)
-
-![image](https://github.com/TygoWolven/connect-your-tribe-squad-page/assets/144010858/b4468a81-4d61-4a2c-b269-fa97deaec78d)
-
-```HTML
-<div class="start-page">
-  <h2 id="start-page-title">Hey! Ik zie niks!<br>Doe het licht aan!</h2>
-  <div class="switch">
-    <div class="button">
-      <div class="button-before">
-      </div>
-    </div>
-  </div>
-</div>
-```
-
 ```HTML
 #menu-button {
     position: fixed;
@@ -63,6 +43,28 @@ Hierboven is het resultaat te zien van wat ik heb gemaakt. Ik zal hier van ook n
     border-radius: var(--round);
 }
 ```
+
+![image](https://github.com/TygoWolven/connect-your-tribe-squad-page/assets/144010858/ac280f68-a3a1-44c1-9551-b3f9e5c37db5)
+
+![image](https://github.com/TygoWolven/connect-your-tribe-squad-page/assets/144010858/4f72bde7-be13-467c-8b8f-4fa9a863d7e8)
+
+![image](https://github.com/TygoWolven/connect-your-tribe-squad-page/assets/144010858/ce187d74-0b90-42f0-8cbb-7af826769964)
+
+![image](https://github.com/TygoWolven/connect-your-tribe-squad-page/assets/144010858/b4468a81-4d61-4a2c-b269-fa97deaec78d)
+
+```HTML
+<div class="start-page">
+  <h2 id="start-page-title">Hey! Ik zie niks!<br>Doe het licht aan!</h2>
+  <div class="switch">
+    <div class="button">
+      <div class="button-before">
+      </div>
+    </div>
+  </div>
+</div>
+```
+
+
 
 ## Testen
 
