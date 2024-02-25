@@ -43,7 +43,7 @@ Hierboven is het resultaat te zien van wat ik heb gemaakt. Ik zal hier van ook n
 }
 ```
 
-Hallo
+Nu de basis van de pagina staat word het tijd om te beginnen met de pagina zelf. Zodra je op de site terecht komt, krijg je eerst een startscherm te zien. Hiermee moet je je lampje aan gaan zetten om de pagina te kunnen bekijken. De HTML-code van de startpagina is hier onder te vinden.
 
 ```HTML
 <div class="start-page">
@@ -56,12 +56,16 @@ Hallo
   </div>
 </div>
 ```
+
+In deze code is te zien dat ik gebruik maak van een div om de main-content te bedekken. Op deze div staat wat tekst en een button, zodra je op deze button klikt zal er een animatie volgen waarbij de div verdwijnt, en de main-content in beeld komt. Op de main-content is dan een lichtbron te zien. Dit is je cursor waarmee je kunt schijnen op alle beschikbare content, om deze beter te kunnen zien. In de onderstaande afbeeldingen is het resultaat.
+
 <img width="600" src="https://github.com/TygoWolven/connect-your-tribe-squad-page/assets/144010858/ac280f68-a3a1-44c1-9551-b3f9e5c37db5">
 
 <img width="600" src="https://github.com/TygoWolven/connect-your-tribe-squad-page/assets/144010858/4f72bde7-be13-467c-8b8f-4fa9a863d7e8">
 
-<img width="300" src="https://github.com/TygoWolven/connect-your-tribe-squad-page/assets/144010858/ce187d74-0b90-42f0-8cbb-7af826769964">
+Nu is deze versie van de pagina klaar. En als kers op de taart nog even een icoontje van de lichtknop bij de titel! ;)
 
+<img width="300" src="https://github.com/TygoWolven/connect-your-tribe-squad-page/assets/144010858/ce187d74-0b90-42f0-8cbb-7af826769964">
 
 
 ## Testen
