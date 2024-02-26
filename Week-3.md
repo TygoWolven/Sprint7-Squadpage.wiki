@@ -4,6 +4,11 @@ Deze week gaan we aan de slag met het dynamische aspect van NodeJS. Hierbij gaan
 
 ## Ontwerpen
 
+![image](https://github.com/TygoWolven/Sprint7-Squadpage/assets/144010858/5acbaa7a-1a4d-4343-83c2-c3e7e0bd0fc0)
+![image](https://github.com/TygoWolven/Sprint7-Squadpage/assets/144010858/c2d01635-879b-4f42-bd67-c082f33b201f)
+
+
+
 ## Bouwen
 
 ![image](https://github.com/TygoWolven/connect-your-tribe-squad-page/assets/144010858/b4468a81-4d61-4a2c-b269-fa97deaec78d)
