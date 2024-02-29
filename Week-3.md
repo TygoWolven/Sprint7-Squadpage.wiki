@@ -17,6 +17,8 @@ Deze week gaan we aan de slag met het dynamische aspect van NodeJS. Hierbij gaan
 
 ## Integreren
 
+Om deze website voor iedereen zichtbaar te krijgen maak ik gebruik van Cyclic. Hierop maak ik gratis een server aan waar mijn website op kan runnen. De [link](https://grumpy-ring-jay.cyclic.app/) van de website is te vinden op de [overzichtspagina](https://github.com/TygoWolven/Sprint7-Squadpage) van deze repository.
+
 ## Code Review
 
 <br>
