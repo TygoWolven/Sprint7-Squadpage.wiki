@@ -76,7 +76,7 @@ De grootste tester van deze pagina ben ik zelf, tijdens het maken van deze versi
 
 ## Integreren
 
-Om deze pagina zichtbaar te krijgen moet ik via de Terminal van Visual Studio Code een 'npm start' uitvoeren. Zo open ik lokaal een pagina waarop mijn werk te zien is. Om deze website voor iedereen zichtbaar te krijgen maak ik gebruik van Cyclic. Hierop maak ik gratis een server aan waar mijn website op kan runnen.
+Om deze pagina zichtbaar te krijgen moet ik via de Terminal van Visual Studio Code een 'npm start' uitvoeren. Zo open ik lokaal een pagina waarop mijn werk te zien is. Deze moet ik refreshen na elke aanpassing in de code.
 
 ## Code Review
 
