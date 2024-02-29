@@ -8,7 +8,9 @@ Het doel van deze week is om een redesign te hebben van je vorig uitgewerkte ide
 
 _De hele pagina is donker en je maakt gebruik van een zaklamp als cursor om te schijnen op de content die je wilt bekijken. Dit idee leek mij wel grappig omdat dit iets geheimzinnigs heeft, waardoor je wilt gaan onderzoeken. Dat sluit mooi aan op een Squadpage, omdat je op een Squadpage wilt onderzoeken wie er allemaal in de Squad zitten._
 
-<img width="600" src="https://github.com/TygoWolven/Sprint7-Squadpage/assets/144010858/5acbaa7a-1a4d-4343-83c2-c3e7e0bd0fc0">
+Mijn idee om dit te redesignen is als volgt. Ik ga in plaats van een lichtknop gebruiken, een raket gebruiken om naar de ruimte te reizen. Hier zal dan ook beperkt zicht zijn op de pagina waardoor je met je cursor moet bijschijnen. De Squadpage word dus een heelal met een planeet, waarin elk sterretje een leerling is. 
+
+<img width="600" src="https://github.com/TygoWolven/Sprint7-Squadpage/assets/144010858/5acbaa7a-1a4d-4343-83c2-c3e7e0bd0fc0"> <br>
 <img width="600" src="https://github.com/TygoWolven/Sprint7-Squadpage/assets/144010858/c2d01635-879b-4f42-bd67-c082f33b201f">
 
 
