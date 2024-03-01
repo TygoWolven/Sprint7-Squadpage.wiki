@@ -25,7 +25,9 @@ Mijn idee om dit te redesignen is als volgt. Ik ga in plaats van een lichtknop g
 
 Om deze website voor iedereen zichtbaar te krijgen maak ik gebruik van Cyclic. Hierop maak ik gratis een server aan waar mijn website op kan runnen. De [link](https://grumpy-ring-jay.cyclic.app/) van de website is te vinden op de [overzichtspagina](https://github.com/TygoWolven/Sprint7-Squadpage) van deze repository.
 
-## Code Review
+## Roadmap
+
+<img width="600" src="https://github.com/TygoWolven/Sprint7-Squadpage/assets/144010858/f1b16450-e136-48d9-8fc5-44a5201838c5">
 
 <br>
 
