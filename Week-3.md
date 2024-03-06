@@ -31,6 +31,10 @@ Om deze website voor iedereen zichtbaar te krijgen maak ik gebruik van Cyclic. H
 
 ## Kampvuursessie
 
+### Feedback
+
+### Verwerking 
+
 
 <br>
 
