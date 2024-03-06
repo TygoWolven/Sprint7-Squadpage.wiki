@@ -36,11 +36,8 @@ Het samenwerken heb ik in 1 woord ervaren als: 'stroef'. Naar mijn idee was er n
 
 ### Gegeven Feedback
 *aan Rukiya:*<br>
-Top: <br>
-_Tijdens de samenwerking voor de planning vond ik dat je goed de leiding nam met het documenteren van de stappen._
- 
-Tip: <br>
-_Probeer bij volgende projecten vaker een update te geven van hoe ver je bent met je pagina, nu kwamen we er pas laat achter dat je nog niet heel veel had staan._
+_Tijdens de samenwerking voor de planning vond ik dat je goed de leiding nam met het documenteren van de stappen. <br><br>
+Probeer bij volgende projecten vaker een update te geven van hoe ver je bent met je pagina, nu kwamen we er pas laat achter dat je nog niet heel veel had staan._
 
 ### Verwerking 
 Ik denk dat we de volgende keer meer moeten focussen op het vaker controleren van elkaars werk, om te kunnen zien of iedereen op schema loopt. Zo wordt het ook makkelijker om ideeën samen te voegen, omdat iedereen dan ook daadwerkelijk een complete pagina heeft gemaakt.
