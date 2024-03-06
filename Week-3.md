@@ -34,6 +34,14 @@ Deze sprint hebben we gedeeltelijk samen moeten werken. De bedoeling was dat we 
 
 Het samenwerken heb ik in 1 woord ervaren als: 'stroef'. Naar mijn idee was er niet erg samenwerking aanwezig omdat iedereen individueel aan zijn eigen website bezig was. Hierbij was er ook een groot verschil tussen wat elk teamlid had gemaakt, waardoor het samenvoegen van ideeën heel lastig ging. Ik was eigenlijk die enige die een complete pagina had gemaakt.
 
+### Gegeven Feedback
+*aan Rukiya:*<br>
+Top: <br>
+_Tijdens de samenwerking voor de planning vond ik dat je goed de leiding nam met het documenteren van de stappen._
+ 
+Tip: <br>
+_Probeer bij volgende projecten vaker een update te geven van hoe ver je bent met je pagina, nu kwamen we er pas laat achter dat je nog niet heel veel had staan._
+
 ### Verwerking 
 Ik denk dat we de volgende keer meer moeten focussen op het vaker controleren van elkaars werk, om te kunnen zien of iedereen op schema loopt. Zo wordt het ook makkelijker om ideeën samen te voegen, omdat iedereen dan ook daadwerkelijk een complete pagina heeft gemaakt.
 
