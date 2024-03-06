@@ -41,6 +41,9 @@ _Tijdens de samenwerking voor de planning vond ik dat je goed de leiding nam met
 **aan Seijno:**<br>
 _Je had goede ideeën voor het team, met wat we konden maken voor de squadpage. Beetje hetzelfde als bij Rukiya, probeer een wat completere pagina te maken, en vraag als dit niet lukt._
 
+**voor mijzelf:**<br>
+_Je werkt goed en snel, jij kwam snel met een goed prototype voor ons ontwerp en bleef goed bezig met nieuwe functies bedenken (randomizer). Probeer wat meer in het team te werken en te communiceren, soms was het niet altijd duidelijk waar we gingen werken of wie wat deed._
+
 ### Verwerking 
 Ik denk dat we de volgende keer meer moeten focussen op het vaker controleren van elkaars werk, om te kunnen zien of iedereen op schema loopt. Zo wordt het ook makkelijker om ideeën samen te voegen, omdat iedereen dan ook daadwerkelijk een complete pagina heeft gemaakt.
 
